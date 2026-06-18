@@ -1,0 +1,7 @@
+interface:
+  display_name: "Prepare Return"
+  short_description: "Return labels from photos"
+  default_prompt: "Use $prepare-return to prepare this return from a product photo, package label, receipt, or order clue."
+
+policy:
+  allow_implicit_invocation: true
